@@ -570,6 +570,28 @@ spec; the public check is fetch_samples.py itself, which any reader
 can re-run. Public copy states each number with its source file,
 which is what REVIEW requires.
 
+#### Update 2026-12-07 (weekly revaluation)
+
+Market re-check, no weight change. Anthropic Research Engineer,
+Post-Training Model Evaluations posted 2026-12-01 (Greenhouse):
+lead the science of how we evaluate production training runs.
+OpenAI Codex Research Engineer still live (posted Oct 27, 2026):
+build evals and environments that expose the next set of model
+failures. Mistral Forge Research Engineer, Evals and Benchmarks,
+verified on the Mistral careers feed 2026-12-06. Hiring value 5 of
+5 stands. New v1.3 real-data candidates (not run, license check
+required at use): Qwen4-35B-A3B, open weights Apache 2.0, Dec 4;
+Molmo 3 4B and 8B with training data and code, Dec 3; Mistral
+Multimodal Embed (Clipstral) 1.24B, Nov 30. Anthropic frontier
+pretraining moved to Jan 2027 (Nov 30): no effect on this project.
+
+Note: this update was proposed for DOSSIER.md in the Dec 7 weekly
+revaluation; DOSSIER.md was removed in PR #16 (portfolio standard
+v2) and REPORT.md is its successor, so the update lands here. The
+candidates above are proposed only (revaluation CAND-2026-12-07-B)
+and await Jesun's ruling; nothing in this section claims they were
+run.
+
 ### Roadmap history (moved from ROADMAP.md)
 
 v1.0 (2026-11-04) closes Learn, Build, and compressed Deep. Compressed
