@@ -596,6 +596,26 @@ run.
 Evidence: weekly revaluation CAND-2026-12-07-B; Qwen4 license per
 its Hugging Face model card: https://huggingface.co/Qwen/Qwen4-35B-A3B.
 
+#### Update 2026-12-14 (weekly revaluation)
+
+Market re-check, no weight change. Anthropic Research Engineer,
+Post-Training Model Evaluations is still live on its Greenhouse
+board (read 2026-12-14): lead the science of how we evaluate
+production training runs. OpenAI Research Engineer, Codex is
+still live (checked on its board 2026-12-13): build evals and
+environments that expose the next set of model failures. Apple
+posted Staff Machine Learning Research Engineer, AI Evaluation
+Platform on 2026-12-09: synthetic test generation, loss discovery,
+LLM judges and how we validate them, and behavior analysis over
+agent traces. Cohere Senior Research Scientist, Model Evaluation
+is still open (checked 2026-12-13): training LLM judges and
+refining LLM-based data synthesis pipelines. Hiring value stands.
+No new real-data candidate is proposed this week, and the Dec 7
+candidates above stay proposed only, awaiting Jesun's ruling.
+
+Evidence: weekly revaluation 2026-12-14, job-board text read via
+search; posting dates as stated in each board record.
+
 ### Roadmap history (moved from ROADMAP.md)
 
 v1.0 (2026-11-04) closes Learn, Build, and compressed Deep. Compressed
